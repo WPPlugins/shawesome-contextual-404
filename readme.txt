@@ -4,7 +4,7 @@ Tags: 404, error page, post type, not found, multilingual
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,10 @@ Only published 404 pages are shown. If an existing redirect applies to the URL, 
 
 Yes. Each site has its own 404 pages, rules and statistics. On uninstall, the data of every site is removed.
 
+= Does it work with WooCommerce? =
+
+Yes. Missing products, product categories, tags and attributes and URLs below the shop page get the 404 page of the post type Products, also with the product base `/shop/%product_cat%/`. URLs below Cart, Checkout and My Account belong to Pages, like any URL below an existing page.
+
 = What happens on uninstall? =
 
 The settings, all 404 pages and the statistics are deleted.
@@ -91,6 +95,11 @@ The settings, all 404 pages and the statistics are deleted.
 7. Front end: the 404 page for pages.
 
 == Changelog ==
+
+= 1.1.0 =
+* The 404 log shows URLs with non-ASCII characters decoded (for example /café-menu instead of /caf%C3%A9-menu).
+* Links to the WordPress.org plugin page and the reviews in the plugin row.
+* FAQ: how the plugin works with WooCommerce.
 
 = 1.0.0 =
 * Initial release.
